@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Classes - Art Beat Guam</title>
+    <!-- Tailwind CSS CDN --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Inter --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        // Custom Tailwind configuration
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            primary: '#0891B2', // A vibrant teal
+                            secondary: '#F59E0B', // A sunny yellow
+                            light: '#F0F9FF', // Light blue/white bg
+                            dark: '#1F2937', // Dark gray for text/footer
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+    </style>
+</head>
+<body class="bg-brand-light font-sans antialiased">
+
+    <!-- Header & Navigation --><header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo --><a href="index.html" class="flex-shrink-0 flex items-center gap-3">
+                    <img class="h-12 w-auto" 
+                         src="Images/artbeatlogo.jpg" 
+                         alt="Art Beat Guam Logo"
+                         onerror="this.src='https://placehold.co/150x50/0891B2/FFFFFF?text=Logo'; this.onerror=null;">
+                    <span class="text-2xl font-bold text-brand-primary hidden sm:block">Art Beat Guam</span>
+                </a>
+                
+                <!-- Desktop Navigation --><div class="hidden md:flex md:items-center md:space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-brand-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Home</a>
+                    <a href="classes.html" class="text-brand-primary font-semibold px-3 py-2 rounded-md text-sm transition duration-150 ease-in-out">Our Classes</a>
+                    <a href="gallery.html" class="text-gray-600 hover:text-brand-primary px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Gallery</a>
+                    <a href="book.html" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-brand-primary hover:bg-brand-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-primary transition duration-150 ease-in-out">
+                        Book a Session
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button --><div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-500 hover:text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-brand-primary">
+                        <span class="sr-only">Open main menu</span>
+                        <!-- Hamburger Icon --><svg id="menu-icon-open" class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <!-- Close Icon (hidden by default) --><svg id="menu-icon-close" class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu (Dropdown) --><div id="mobile-menu" class="hidden md:hidden absolute top-20 inset-x-0 bg-white shadow-lg z-40">
+            <div class="pt-2 pb-4 space-y-1">
+                <a href="index.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Home</a>
+                <a href="classes.html" class="block pl-3 pr-4 py-2 border-l-4 border-brand-primary bg-brand-light text-base font-medium text-brand-primary">Our Classes</a>
+                <a href="gallery.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Gallery</a>
+                <a href="book.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Book a Session</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area --><main>
+        <div class="py-16 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-5xl font-bold text-brand-primary">Our Classes</h2>
+                    <p class="mt-4 text-lg text-gray-600">We have something for every budding artist!</p>
+                </div>
+
+                <!-- Card Grid --><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Card: Paint Night --><div class="bg-brand-light rounded-xl shadow-lg overflow-hidden flex flex-col">
+                        <img class="h-56 w-full object-cover" 
+                             src="Images/paintnight.jpg" 
+                             alt="Paint night event"
+                             onerror="this.src='https://placehold.co/400x300/0891B2/FFFFFF?text=Paint+Night'; this.onerror=null;">
+                        <div class="p-6 flex-grow">
+                            <h3 class="text-2xl font-semibold text-brand-dark">Paint Night</h3>
+                            <p class="mt-3 text-base text-gray-600">$40/person | $60/2persons</p>
+                        </div>
+                        <div class="p-6 bg-white border-t border-gray-200">
+                             <a href="book.html" class="inline-block w-full text-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-brand-primary hover:bg-brand-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-primary transition duration-150 ease-in-out">
+                                Book Now
+                             </a>
+                        </div>
+                    </div>
+
+                    <!-- Card: After-lunch painting sessions --><div class="bg-brand-light rounded-xl shadow-lg overflow-hidden flex flex-col">
+                        <img class="h-56 w-full object-fill" 
+                             src="Images/afterlunch.jpg" 
+                             alt="After-lunch painting session"
+                             onerror="this.src='https://placehold.co/400x300/0891B2/FFFFFF?text=After-Lunch'; this.onerror=null;">
+                        <div class="p-6 flex-grow">
+                            <h3 class="text-2xl font-semibold text-brand-dark">After-Lunch Painting Sessions</h3>
+                            <p class="mt-3 text-base text-gray-600">$40/person | $60/2persons</p>
+                        </div>
+                        <div class="p-6 bg-white border-t border-gray-200">
+                             <a href="book.html" class="inline-block w-full text-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-brand-primary hover:bg-brand-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-primary transition duration-150 ease-in-out">
+                                Book Now
+                             </a>
+                        </div>
+                    </div>
+
+                    <!-- Card: Afterschool Classes --><div class="bg-brand-light rounded-xl shadow-lg overflow-hidden flex flex-col">
+                        <img class="h-56 w-full object-contain" 
+                             src="Images/afterschool.jpg" 
+                             alt="Afterschool art classes"
+                             onerror="this.src='https://placehold.co/400x300/F59E0B/FFFFFF?text=Afterschool'; this.onerror=null;">
+                        <div class="p-6 flex-grow">
+                            <h3 class="text-2xl font-semibold text-brand-dark">Afterschool Classes</h3>
+                            <p class="mt-3 text-base text-gray-600">Ages 4-6: $15-18/session | Ages 6+: $20-25/session</p>
+                        </div>
+                        <div class="p-6 bg-white border-t border-gray-200">
+                             <a href="book.html" class="inline-block w-full text-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-brand-primary hover:bg-brand-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-primary transition duration-150 ease-in-out">
+                                Book Now
+                             </a>
+                        </div>
+                    </div>
+
+                    <!-- End of Grid -->
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer --><footer class="bg-brand-dark">
+        <div class="container mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="xl:grid xl:grid-cols-3 xl:gap-8">
+                <div class="space-y-8 xl:col-span-1">
+                    <a href="index.html" class="flex-shrink-0 flex items-center gap-3">
+                        <img class="h-10 w-auto" 
+                             src="Images/artbeatlogo.jpg" 
+                             alt="Art Beat Guam Logo"
+                             onerror="this.src='https://placehold.co/150x40/0891B2/FFFFFF?text=Logo'; this.onerror=null;">
+                         <span class="text-2xl font-bold text-white">Art Beat Guam</span>
+                    </a>
+                    <p class="text-gray-400 text-base">
+                        Inspiring Guam's next generation of artists, one painting at a time.
+                    </p>
+                    <!-- Social Media Links --><div class="flex space-x-6">
+                        <!-- Add your actual social links here --><a href="https://www.facebook.com/p/Art-Beat-Guam-100047803939194/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-300">
+                            <span class="sr-only">Facebook</span>
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" />
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/artbeatguam/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-300">
+                            <span class="sr-only">Instagram</span>
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2C22,19.4 19.4,22 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8C2,4.6 4.6,2 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4A3.6,3.6 0 0,0 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6A3.6,3.6 0 0,0 16.4,4H7.6M17.2,6A1.2,1.2 0 0,1 18.4,7.2A1.2,1.2 0 0,1 17.2,8.4A1.2,1.2 0 0,1 16,7.2A1.2,1.2 0 0,1 17.2,6M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-12 grid grid-cols-2 gap-8 xl:mt-0 xl:col-span-2">
+                    <div class="md:grid md:grid-cols-2 md:gap-8">
+                        <div>
+                            <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">Navigation</h3>
+                            <ul role="list" class="mt-4 space-y-4">
+                                <li><a href="index.html" class="text-base text-gray-400 hover:text-white">Home</a></li>
+                                <li><a href="classes.html" class="text-base text-gray-400 hover:text-white">Our Classes</a></li>
+                                <li><a href="gallery.html" class="text-base text-gray-400 hover:text-white">Gallery</a></li>
+                                <li><a href="book.html" class="text-base text-gray-400 hover:text-white">Book Now</a></li>
+                            </ul>
+                        </div>
+                        <div class="mt-12 md:mt-0">
+                            <h3 class="text-sm font-semibold text-gray-300 tracking-wider uppercase">Contact</h3>
+                            <ul role="list" class="mt-4 space-y-4">
+                                <li class="text-base text-gray-400"><a href="tel:+16716894599" class="hover:text-white transition-colors duration-150 ease-in-out">+1 671-689-4599</a></li>
+                                <li class="text-base text-gray-400"><a href="mailto:artbeatguam@yahoo.com" class="hover:text-white transition-colors duration-1.50 ease-in-out">artbeatguam@yahoo.com</a></li>
+                                <li class="text-base text-gray-400">
+                                    <a href="https://www.google.com/maps/search/?api=1&query=121%20Takano%20Ln%203rd%20Floor" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors duration-150 ease-in-out">
+                                        305A RBC Building, 3rd Floor<br>121 Takano Lane, Tamuning, Guam
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-700 pt-8">
+                <p class="text-base text-gray-400 xl:text-center">&copy; 2025 Art Beat Guam. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // --- Mobile Menu Toggle ---
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const openIcon = document.getElementById('menu-icon-open');
+        const closeIcon = document.getElementById('menu-icon-close');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('hidden');
+            openIcon.classList.toggle('hidden');
+            openIcon.classList.toggle('block');
+            closeIcon.classList.toggle('hidden');
+            closeIcon.classList.toggle('block');
+        }
+
+        menuButton.addEventListener('click', toggleMenu);
+    </script>
+</body>
+</html>
